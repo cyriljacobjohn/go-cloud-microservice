@@ -1,0 +1,26 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Dependency files
+vendor/
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# Terraform local state
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.backup
+
+# Docker
+*.log
+
+# MacOS cruft
+.DS_Store
